@@ -1,0 +1,17 @@
+*
+!/.gitignore
+!/README.md
+!/install.py
+!/3ECARE-ChatGPT.txt
+!/3ecare-video/scripts/studio.py
+!/3ecare-video/references/setup.md
+!/3ecare-video/
+!/3ecare-video/SKILL.md
+!/3ecare-video/agents/
+!/3ecare-video/agents/openai.yaml
+!/3ecare-video/scripts/
+!/3ecare-video/scripts/baseline.py
+!/3ecare-video/scripts/check_delivery.py
+!/3ecare-video/references/
+!/3ecare-video/references/production.md
+!/3ecare-video/references/timing-audio.md

@@ -1,0 +1,7 @@
+interface:
+  display_name: "3ECARE 产品建模与视频制作"
+  short_description: "按需引导安装 Blender 和视频工具，校对产品模型，规划多角度图片与三维广告"
+  default_prompt: "请用 $3ecare-video 带我检查制作环境，按需安装工具，再开始第一组多角度产品图。"
+
+policy:
+  allow_implicit_invocation: true
