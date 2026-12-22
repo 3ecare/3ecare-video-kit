@@ -5,7 +5,8 @@ import shutil
 
 NAME = "3ecare-video"
 FILES = ("SKILL.md", "agents/openai.yaml", "references/production.md",
-         "references/timing-audio.md", "references/setup.md", "scripts/studio.py", "scripts/baseline.py", "scripts/check_delivery.py")
+         "references/timing-audio.md", "references/setup.md", "scripts/studio.py", "scripts/baseline.py", "scripts/check_delivery.py",
+         "references/brushing.md", "scripts/brush_response.py")
 
 
 def main():

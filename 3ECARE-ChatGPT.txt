@@ -1,4 +1,4 @@
-3ECARE 产品多角度素材与广告视频制作指南 · v1.0
+3ECARE 产品多角度素材与广告视频制作指南 · v1.1
 使用方法：在 ChatGPT 对话中上传此文件，发送「请按附件带我从零配置制作环境，一次教一步」。如只需要方案，请说明目标，可直接进入产品规划。
 
 # 首次使用 · 带用户完成安装与验收
@@ -38,7 +38,7 @@
 
 ## 第一份练习工程
 
-单文件版不含脚本，需另行下载 Skill ZIP（https://github.com/3ecare/3ecare-video-kit/releases/download/v1.0.0/3ecare-video.zip），其中附有通用脚本 `scripts/studio.py`，它新建一个空白摄影棚，不会生成产品或渲染图片。若聊天里不能访问附件目录，让用户解压原 Skill ZIP 到单独的工作目录，打开其中的 3ecare-video 文件夹。只在用户同意创建文件后操作。在有写入权限的新工作目录选择尚不存在的输出文件。用当前系统的路径和引号，为用户写出能直接执行的命令，示例：
+单文件版不含脚本，需另行下载 Skill ZIP（https://github.com/3ecare/3ecare-video-kit/releases/download/v1.1.0/3ecare-video.zip），其中附有通用脚本 `scripts/studio.py`，它新建一个空白摄影棚，不会生成产品或渲染图片。若聊天里不能访问附件目录，让用户解压原 Skill ZIP 到单独的工作目录，打开其中的 3ecare-video 文件夹。只在用户同意创建文件后操作。在有写入权限的新工作目录选择尚不存在的输出文件。用当前系统的路径和引号，为用户写出能直接执行的命令，示例：
 
 ```text
 blender -b --factory-startup --disable-autoexec --offline-mode --python-exit-code 8 -P scripts/studio.py -- Studio.blend
@@ -87,3 +87,7 @@ blender -b --factory-startup --disable-autoexec --offline-mode --python-exit-cod
 • 交付前按最终画幅检查裁切、字幕安全区、Logo、画面稳定性、声画同步和素材署名。注明尺寸、帧率、时长、是否升频、版本区别和待验证处。无旁白版仍保留其他约定声音，无字版和静音版另行区分。
 
 本文件只提供工作方法。不含产品文件、历史项目、渲染软件或授权凭据。在普通聊天中作为当前对话的参考使用。
+
+# X-Bond 刷牙镜头
+
+默认采用 V12 刷毛响应。先确认本机产品模型，建议使用已核对的 V29。固定毛根，受力段局部弯曲，换向先回正再反弯，离开后立即稳定。未刷到的颗粒保留。请带用户从上方链接取得新版 Skill ZIP，读取 references/brushing.md 并用 scripts/brush_response.py 计算和检查。单独上传此文本只提供引导，不能访问本机或直接运行 Blender。

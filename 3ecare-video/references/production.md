@@ -26,3 +26,5 @@
 ## 可選的素材校驗
 
 在 Skill 根目錄執行 `python scripts/baseline.py --source SOURCE --manifest MANIFEST`。替換為本案來源資料夾和可信任的 UTF-8 JSON 清單路徑。清單以相對檔名為鍵、SHA-256 十六進位摘要為值，只納入本次指定的原始素材。加 `--stage DEST` 可在尚不存在的獨立目錄建立副本並再次驗證。此工具不執行素材、不渲染。
+
+X-Bond 刷毛接觸鏡頭預設依 [V12 刷毛動作與驗收](brushing.md) 執行。
